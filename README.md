@@ -25,13 +25,9 @@
 
 ### 💫 About Me
 
-<img align="right" width="300" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" alt="Coding" />
-
 - 🔐 **Cybersecurity researcher & backend developer**
 - 🌐 Currently exploring **web security**, application vulnerabilities and **secure authentication** architectures
 - 🤝 Open to **collaborating and contributing** on cybersecurity-focused projects, security tooling and backend infrastructure
-
-<br clear="right" />
 
 ---
 
